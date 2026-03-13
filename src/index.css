@@ -1,0 +1,38 @@
+/* Google Fonts — Cormorant Garamond + DM Sans */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Base resets ───────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+  background-color: #FAF9F6;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  color: #1E1A14;
+  background-color: #FAF9F6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ─── Subtle focus ring (brand-consistent) ──────────────────────────── */
+:focus-visible {
+  outline: 2px solid #8B6000;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
